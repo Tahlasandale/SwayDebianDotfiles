@@ -1,0 +1,4 @@
+Name=SwayFX
+Exec=/home/bison/.local/bin/swayfx -c /home/bison/.config/sway/config-fx
+Environment=wayland
+DesktopNames=sway

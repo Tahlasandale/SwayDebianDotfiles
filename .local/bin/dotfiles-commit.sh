@@ -8,7 +8,8 @@ set -u
 GIT="git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME"
 
 $GIT add -f \
-  ~/.config/sway/config ~/.config/sway/catppuccin-mocha ~/.config/sway/wrapper.sh \
+  ~/.config/sway/config ~/.config/sway/config-fx ~/.config/sway/swayfx.conf ~/.config/sway/catppuccin-mocha ~/.config/sway/wrapper.sh \
+  ~/.config/emptty-custom-sessions/swayfx.desktop \
   ~/.config/waybar/config ~/.config/waybar/style.css ~/.config/waybar/mocha.css \
   ~/.config/tofi/config \
   ~/.config/mako/config \

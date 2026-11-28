@@ -1,0 +1,2 @@
+include /home/bison/.config/sway/config
+include /home/bison/.config/sway/swayfx.conf
