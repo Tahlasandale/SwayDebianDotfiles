@@ -137,6 +137,9 @@ bindsym $mod+v splitv
 bindsym $mod+f fullscreen toggle
 bindsym $mod+Shift+space floating toggle
 
+# Déblocage de secours du trackpad ELAN
+bindsym $mod+Shift+t exec ~/.local/bin/touchpad-reset
+
 # Recharger la configuration
 
 bindsym $mod+Shift+r reload

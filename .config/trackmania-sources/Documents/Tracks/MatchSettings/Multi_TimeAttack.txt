@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<playlist>
+	<gameinfos>
+		<game_mode>1</game_mode>
+		<chat_time>10000</chat_time>
+		<finishtimeout>1</finishtimeout>
+		<allwarmupduration>0</allwarmupduration>
+		<disablerespawn>0</disablerespawn>
+		<forceshowallopponents>0</forceshowallopponents>
+		<rounds_pointslimit>30</rounds_pointslimit>
+		<rounds_usenewrules>0</rounds_usenewrules>
+		<rounds_forcedlaps>0</rounds_forcedlaps>
+		<timeattack_limit>180000</timeattack_limit>
+		<timeattack_synchstartperiod>0</timeattack_synchstartperiod>
+		<laps_nblaps>3</laps_nblaps>
+		<laps_timelimit>0</laps_timelimit>
+	</gameinfos>
+
+	<hotseat>
+		<game_mode>1</game_mode>
+		<time_limit>300000</time_limit>
+		<rounds_count>5</rounds_count>
+	</hotseat>
+
+	<filter>
+		<is_lan>1</is_lan>
+		<is_internet>1</is_internet>
+		<is_solo>0</is_solo>
+		<is_hotseat>1</is_hotseat>
+		<sort_index>7</sort_index>
+		<random_map_order>0</random_map_order>
+		<force_default_gamemode>0</force_default_gamemode>
+	</filter>
+
+	<startindex>0</startindex>
+	<challenge>
+		<file>Challenges\Multi_Laps\3 laps mega short.Challenge.Gbx</file>
+		<ident>wi4TPXkraD1COD7MBWpqAGkB35c</ident>
+	</challenge>
+	<challenge>
+		<file>Challenges\Multi_Laps\8_Track (3 laps).Challenge.Gbx</file>
+		<ident>KD4RxBdxOvTaQPEMwW2R5HnROm4</ident>
+	</challenge>
+	<challenge>
+		<file>Challenges\Multi_Laps\FSS 3 laps 3.Challenge.Gbx</file>
+		<ident>Q8jvffbIiiaIepxUzf2FVmfsMG</ident>
+	</challenge>
+	<challenge>
+		<file>Challenges\Multi_Laps\Follow - Mans.Challenge.Gbx</file>
+		<ident>U56RdJFiafEqlU4GPKIebtUI_6j</ident>
+	</challenge>
+	<challenge>
+		<file>Challenges\Multi_Laps\GG laps (3 laps).Challenge.Gbx</file>
+		<ident>IcJReP1Y_O8EOa0ejzjGsjIrge2</ident>
+	</challenge>
+	<challenge>
+		<file>Challenges\Multi_Laps\LAPS Mira Life (3 laps).Challenge.Gbx</file>
+		<ident>hKErvrec8LW8BLv8Tfxu7jT9ju8</ident>
+	</challenge>
+	<challenge>
+		<file>Challenges\Multi_Laps\LAPS Your Dreams (3 laps).Challenge.Gbx</file>
+		<ident>r17RkOfSiPHzirEbGgx6NzUFvoe</ident>
+	</challenge>
+	<challenge>
+		<file>Challenges\Multi_Laps\Laps World (5 laps).Challenge.Gbx</file>
+		<ident>NLywB3YocjYNRAIymMulFQXqGsl</ident>
+	</challenge>
+	<challenge>
+		<file>Challenges\Multi_Laps\Le Mans Race 2.Challenge.Gbx</file>
+		<ident>qBZwT7ZE13V2gDwgXTiEQUb0gQ7</ident>
+	</challenge>
+	<challenge>
+		<file>Challenges\Multi_Laps\Le Mans.Challenge.Gbx</file>
+		<ident>4Qvwd3Ka1LD8CjNHDNZ4CFi4J2</ident>
+	</challenge>
+	<challenge>
+		<file>Challenges\Multi_Laps\Mini 3 Laps.Challenge.Gbx</file>
+		<ident>FPoqDfuQomzGeKfwBNzyOK7Ly8d</ident>
+	</challenge>
+	<challenge>
+		<file>Challenges\Multi_Laps\Mini Nascar (3 laps).Challenge.Gbx</file>
+		<ident>ezjbbzHC_CAe5QbSePQQrpoa0jl</ident>
+	</challenge>
+	<challenge>
+		<file>Challenges\Multi_Laps\NASCAR mini (3 laps).Challenge.Gbx</file>
+		<ident>64OUM6_POVRGKVh7RRgcIfU1E48</ident>
+	</challenge>
+	<challenge>
+		<file>Challenges\Multi_Laps\Nascar Dome (3 laps).Challenge.Gbx</file>
+		<ident>gbyVWVjuey6gEw2BfZ12hhLiO0h</ident>
+	</challenge>
+	<challenge>
+		<file>Challenges\Multi_Laps\Nascar F1 Dome (3 laps).Challenge.Gbx</file>
+		<ident>PbguEyJj_4of2HQmKbqjMJNPKc9</ident>
+	</challenge>
+	<challenge>
+		<file>Challenges\Multi_Laps\The Circuit of Speed (5 laps).Challenge.Gbx</file>
+		<ident>pwVuz3DzueNH14R3V5CQmDXYkvm</ident>
+	</challenge>
+	<challenge>
+		<file>Challenges\Multi_Laps\[Nadeo] A08 - Endurance (3 tours).Challenge.Gbx</file>
+		<ident>KDBPTuNkrZG6jMxuRqmDBbLjfp6</ident>
+	</challenge>
+	<challenge>
+		<file>Challenges\Multi_Laps\[Nadeo] B08 - Endurance (5 tours).Challenge.Gbx</file>
+		<ident>u8RcNHvafbeKfHcNvgye0uq_jpb</ident>
+	</challenge>
+	<challenge>
+		<file>Challenges\Multi_Laps\[Nadeo] C05 - Endurance (2 tours).Challenge.Gbx</file>
+		<ident>UR7xWwTkMeFB2kqVLVVOGDBCKFb</ident>
+	</challenge>
+	<challenge>
+		<file>Challenges\Multi_Laps\[Nadeo] C14 - Endurance (3 tours).Challenge.Gbx</file>
+		<ident>uuGCAivChymPBU6TAHp6qIKSoR4</ident>
+	</challenge>
+</playlist>

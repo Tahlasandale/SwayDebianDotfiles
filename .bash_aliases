@@ -35,6 +35,9 @@ alias agy-y='agy --dangerously-skip-permissions'
 alias claw='/home/bison/claw-code/rust/target/debug/claw'
 alias claw-y='/home/bison/claw-code/rust/target/debug/claw --dangerously-skip-permissions'
 
+# Thot 📜 (Harness d'Agent IA v2)
+alias thot='/home/bison/Documents/dev/harness/thotv2/bin/thot'
+
 # --- Docker a la demande (On-Demand) ---
 docker() {
     if ! systemctl is-active --quiet docker; then
