@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="10 12 92 92" fill="none">
+  <defs>
+    <clipPath id="ag_clip">
+      <path d="M89.6992 93.695C94.3659 97.195 101.366 94.8617 94.9492 88.445C75.6992 69.7783 79.7825 18.445 55.8659 18.445C31.9492 18.445 36.0325 69.7783 16.7825 88.445C9.78251 95.445 17.3658 97.195 22.0325 93.695C40.1159 81.445 38.9492 59.8617 55.8659 59.8617C72.7825 59.8617 71.6159 81.445 89.6992 93.695Z"/>
+    </clipPath>
+    <radialGradient id="ag_red" cx="0.72" cy="0.24" r="0.48">
+      <stop offset="0%" stop-color="#FC413D" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#FC413D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ag_yellow" cx="0.34" cy="0.22" r="0.48">
+      <stop offset="0%" stop-color="#FFE432" stop-opacity="1"/>
+      <stop offset="60%" stop-color="#FBBC04" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#FBBC04" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ag_green" cx="0.20" cy="0.72" r="0.52">
+      <stop offset="0%" stop-color="#00B95C" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#00B95C" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ag_blue" cx="0.78" cy="0.82" r="0.55">
+      <stop offset="0%" stop-color="#3186FF" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#3186FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g clip-path="url(#ag_clip)">
+    <rect x="10" y="12" width="92" height="92" fill="#3186FF"/>
+    <rect x="10" y="12" width="92" height="92" fill="url(#ag_green)"/>
+    <rect x="10" y="12" width="92" height="92" fill="url(#ag_yellow)"/>
+    <rect x="10" y="12" width="92" height="92" fill="url(#ag_red)"/>
+    <rect x="10" y="12" width="92" height="92" fill="url(#ag_blue)"/>
+  </g>
+</svg>

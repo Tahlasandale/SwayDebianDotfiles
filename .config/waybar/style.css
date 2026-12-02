@@ -319,20 +319,25 @@ button:hover {
 }
 
 #custom-telegram {
-    color: @sky;
+    min-width: 16px;
+    padding: 0 5px;
+    background-image: url("icons/antigravity-running.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 14px 14px;
 }
 
 #custom-telegram.stopped {
-    color: @overlay0;
+    background-image: url("icons/antigravity-stopped.svg");
 }
 
 #custom-telegram.starting,
 #custom-telegram.stopping {
-    color: @yellow;
+    background-image: url("icons/antigravity-starting.svg");
 }
 
 #custom-telegram.failed {
-    color: @red;
+    background-image: url("icons/antigravity-failed.svg");
 }
 
 #custom-telegram:hover {
@@ -341,20 +346,25 @@ button:hover {
 }
 
 #custom-opencode {
-    color: @mauve;
+    min-width: 16px;
+    padding: 0 5px;
+    background-image: url("icons/opencode-running.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 14px 14px;
 }
 
 #custom-opencode.stopped {
-    color: @overlay0;
+    background-image: url("icons/opencode-stopped.svg");
 }
 
 #custom-opencode.starting,
 #custom-opencode.stopping {
-    color: @yellow;
+    background-image: url("icons/opencode-starting.svg");
 }
 
 #custom-opencode.failed {
-    color: @red;
+    background-image: url("icons/opencode-failed.svg");
 }
 
 #custom-opencode:hover {

@@ -10,7 +10,7 @@ GIT="git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME"
 $GIT add -f \
   ~/.config/sway/config ~/.config/sway/config-fx ~/.config/sway/swayfx.conf ~/.config/sway/catppuccin-mocha ~/.config/sway/wrapper.sh \
   ~/.config/emptty ~/.config/emptty-custom-sessions/swayfx.desktop \
-  ~/.config/waybar/config ~/.config/waybar/style.css ~/.config/waybar/mocha.css \
+  ~/.config/waybar/config ~/.config/waybar/style.css ~/.config/waybar/mocha.css ~/.config/waybar/icons \
   ~/.config/tofi/config \
   ~/.config/mako/config \
   ~/.config/swaylock/config \
@@ -45,6 +45,7 @@ $GIT add -f \
   ~/.config/systemd/user/syncthing.service \
   ~/.local/bin/waybar-telegram.sh ~/.local/bin/telegram-toggle.sh ~/.local/bin/agybot \
   ~/.local/bin/waybar-opencode.sh ~/.local/bin/opencode-toggle.sh ~/.local/bin/opencodebot \
+  ~/.local/bin/waybar-reload.sh \
   ~/.config/systemd/user/mobile-agy.service ~/.config/systemd/user/opencode-telegram.service \
   ~/.local/bin/cliphist-daemon.sh ~/.local/bin/cliphist-tofi.sh ~/.local/bin/sway-focused-info \
   ~/.local/bin/screenshot-area.sh ~/.local/bin/slurp \
