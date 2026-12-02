@@ -1,0 +1,41 @@
+#!/bin/sh
+# opencodebot — Raccourci CLI pour contrôler la passerelle Telegram OpenCode (opencode-telegram)
+
+SERVICE="opencode-telegram.service"
+TOGGLE="$HOME/.local/bin/opencode-toggle.sh"
+SIGNAL=11
+
+cmd="${1:-toggle}"
+
+case "$cmd" in
+    toggle)
+        "$TOGGLE"
+        state=$(systemctl --user is-active "$SERVICE" 2>/dev/null || true)
+        printf 'opencodebot: %s\n' "${state:-inactive}"
+        ;;
+    on|start)
+        systemctl --user start "$SERVICE"
+        pkill -RTMIN+"$SIGNAL" waybar 2>/dev/null || true
+        printf 'opencodebot: %s\n' "$(systemctl --user is-active "$SERVICE" 2>/dev/null || true)"
+        ;;
+    off|stop)
+        systemctl --user stop "$SERVICE"
+        pkill -RTMIN+"$SIGNAL" waybar 2>/dev/null || true
+        printf 'opencodebot: %s\n' "$(systemctl --user is-active "$SERVICE" 2>/dev/null || true)"
+        ;;
+    restart)
+        systemctl --user restart "$SERVICE"
+        pkill -RTMIN+"$SIGNAL" waybar 2>/dev/null || true
+        printf 'opencodebot: %s\n' "$(systemctl --user is-active "$SERVICE" 2>/dev/null || true)"
+        ;;
+    status)
+        systemctl --user status "$SERVICE" --no-pager
+        ;;
+    logs|log)
+        exec journalctl --user -u "$SERVICE" -f -n 50
+        ;;
+    *)
+        printf 'Usage: opencodebot [toggle|on|off|restart|status|logs]\n' >&2
+        exit 1
+        ;;
+esac

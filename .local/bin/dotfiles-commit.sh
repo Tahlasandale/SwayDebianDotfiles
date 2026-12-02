@@ -43,6 +43,9 @@ $GIT add -f \
   ~/.local/bin/waybar-battery.sh ~/.local/bin/waybar-battery-toggle.sh \
   ~/.local/bin/syncthing-toggle.sh ~/.local/bin/syncthing-open-ui.sh ~/.local/bin/syncthing-after-session.sh \
   ~/.config/systemd/user/syncthing.service \
+  ~/.local/bin/waybar-telegram.sh ~/.local/bin/telegram-toggle.sh ~/.local/bin/agybot \
+  ~/.local/bin/waybar-opencode.sh ~/.local/bin/opencode-toggle.sh ~/.local/bin/opencodebot \
+  ~/.config/systemd/user/mobile-agy.service ~/.config/systemd/user/opencode-telegram.service \
   ~/.local/bin/cliphist-daemon.sh ~/.local/bin/cliphist-tofi.sh ~/.local/bin/sway-focused-info \
   ~/.local/bin/screenshot-area.sh ~/.local/bin/slurp \
   ~/.local/bin/claw-y \
@@ -59,9 +62,9 @@ $GIT add -f \
   ~/.local/bin/dotfiles-commit.sh
 
 # Garde-fou secrets : abort si l'index contient un chemin sensible ou une cle privee
-if $GIT diff --cached --name-only | grep -Ei 'gh/hosts\.yml|kdeconnect|/\.opencode/|opencode\.json|/\.claw/settings\.json$|\.pem$|token|secret|/\.dotfiles/' >/dev/null; then
+if $GIT diff --cached --name-only | grep -Ei 'gh/hosts\.yml|kdeconnect|/\.opencode/|opencode\.json|/\.claw/settings\.json$|mobile-agy/\.env$|opencode-telegram-bot/\.env$|\.pem$|token|secret|/\.dotfiles/' >/dev/null; then
     echo "ABORT : fichier sensible detecte dans l'index :" >&2
-    $GIT diff --cached --name-only | grep -Ei 'gh/hosts\.yml|kdeconnect|/\.opencode/|opencode\.json|/\.claw/settings\.json$|\.pem$|token|secret|/\.dotfiles/' >&2
+    $GIT diff --cached --name-only | grep -Ei 'gh/hosts\.yml|kdeconnect|/\.opencode/|opencode\.json|/\.claw/settings\.json$|mobile-agy/\.env$|opencode-telegram-bot/\.env$|\.pem$|token|secret|/\.dotfiles/' >&2
     exit 1
 fi
 

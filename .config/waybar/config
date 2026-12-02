@@ -56,6 +56,8 @@
             "network",
             "custom/syncthing",
             "custom/megasync",
+            "custom/telegram",
+            "custom/opencode",
             "power-profiles-daemon",
             "cpu",
             "memory",
@@ -269,6 +271,24 @@
         "on-click": "pgrep -x megasync >/dev/null || megasync &",
         "on-double-click": "swaymsg '[class=\"(?i)megasync\"] focus' 2>/dev/null || swaymsg '[app_id=\"(?i)megasync\"] focus' 2>/dev/null || megasync &",
         "on-click-right": "killall megasync 2>/dev/null || true"
+    },
+    "custom/telegram": {
+        "exec": "$HOME/.local/bin/waybar-telegram.sh",
+        "return-type": "json",
+        "interval": 5,
+        "signal": 10,
+        "format": "{text}",
+        "on-click": "$HOME/.local/bin/telegram-toggle.sh",
+        "on-click-right": "foot -T 'mobile-agy logs' journalctl --user -u mobile-agy.service -f -n 50"
+    },
+    "custom/opencode": {
+        "exec": "$HOME/.local/bin/waybar-opencode.sh",
+        "return-type": "json",
+        "interval": 5,
+        "signal": 11,
+        "format": "{text}",
+        "on-click": "$HOME/.local/bin/opencode-toggle.sh",
+        "on-click-right": "foot -T 'opencode-telegram logs' journalctl --user -u opencode-telegram.service -f -n 50"
     },
     "custom/displays": {
         "format": "󰍹",

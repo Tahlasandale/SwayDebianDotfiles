@@ -1,0 +1,41 @@
+#!/bin/sh
+# agybot — Raccourci CLI pour contrôler la passerelle Telegram Antigravity (mobile-agy)
+
+SERVICE="mobile-agy.service"
+TOGGLE="$HOME/.local/bin/telegram-toggle.sh"
+SIGNAL=10
+
+cmd="${1:-toggle}"
+
+case "$cmd" in
+    toggle)
+        "$TOGGLE"
+        state=$(systemctl --user is-active "$SERVICE" 2>/dev/null || true)
+        printf 'agybot: %s\n' "${state:-inactive}"
+        ;;
+    on|start)
+        systemctl --user start "$SERVICE"
+        pkill -RTMIN+"$SIGNAL" waybar 2>/dev/null || true
+        printf 'agybot: %s\n' "$(systemctl --user is-active "$SERVICE" 2>/dev/null || true)"
+        ;;
+    off|stop)
+        systemctl --user stop "$SERVICE"
+        pkill -RTMIN+"$SIGNAL" waybar 2>/dev/null || true
+        printf 'agybot: %s\n' "$(systemctl --user is-active "$SERVICE" 2>/dev/null || true)"
+        ;;
+    restart)
+        systemctl --user restart "$SERVICE"
+        pkill -RTMIN+"$SIGNAL" waybar 2>/dev/null || true
+        printf 'agybot: %s\n' "$(systemctl --user is-active "$SERVICE" 2>/dev/null || true)"
+        ;;
+    status)
+        systemctl --user status "$SERVICE" --no-pager
+        ;;
+    logs|log)
+        exec journalctl --user -u "$SERVICE" -f -n 50
+        ;;
+    *)
+        printf 'Usage: agybot [toggle|on|off|restart|status|logs]\n' >&2
+        exit 1
+        ;;
+esac

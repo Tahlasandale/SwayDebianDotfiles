@@ -99,6 +99,8 @@ button:hover {
 #network,
 #custom-syncthing,
 #custom-megasync,
+#custom-telegram,
+#custom-opencode,
 #power-profiles-daemon,
 #cpu,
 #memory,
@@ -312,6 +314,50 @@ button:hover {
 }
 
 #custom-megasync:hover {
+    background-color: @surface1;
+    border-radius: 0;
+}
+
+#custom-telegram {
+    color: @sky;
+}
+
+#custom-telegram.stopped {
+    color: @overlay0;
+}
+
+#custom-telegram.starting,
+#custom-telegram.stopping {
+    color: @yellow;
+}
+
+#custom-telegram.failed {
+    color: @red;
+}
+
+#custom-telegram:hover {
+    background-color: @surface1;
+    border-radius: 0;
+}
+
+#custom-opencode {
+    color: @mauve;
+}
+
+#custom-opencode.stopped {
+    color: @overlay0;
+}
+
+#custom-opencode.starting,
+#custom-opencode.stopping {
+    color: @yellow;
+}
+
+#custom-opencode.failed {
+    color: @red;
+}
+
+#custom-opencode:hover {
     background-color: @surface1;
     border-radius: 0;
 }

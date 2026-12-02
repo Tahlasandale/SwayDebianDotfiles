@@ -1,0 +1,15 @@
+[Unit]
+Description=OpenCode Telegram Bot (@grinev/opencode-telegram-bot)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+Environment=PATH=/home/bison/.opencode/bin:/home/bison/.local/bin:/home/bison/.bun/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/home/bison/.local/bin/node /home/bison/.local/bin/opencode-telegram start
+Restart=on-failure
+RestartSec=5s
+Slice=background.slice
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,16 @@
+[Unit]
+Description=mobile-agy Telegram gateway for Google Antigravity CLI
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/bison/dev/mobile-agy
+Environment=PATH=/home/bison/.local/bin:/home/bison/.bun/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/home/bison/.local/bin/node /home/bison/dev/mobile-agy/dist/bin/cli.js start
+Restart=on-failure
+RestartSec=5s
+Slice=background.slice
+
+[Install]
+WantedBy=default.target
